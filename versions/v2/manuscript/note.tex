@@ -1,0 +1,368 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={A sharp correction to the Randić index conjecture of Akhter, Jamil and Tomescu for k-apex trees},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Extremal graph theory; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{A sharp correction to the Randi\'c index conjecture\\
+of Akhter, Jamil and Tomescu for $k$-apex trees}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We refute Conjecture~1 of Akhter, Jamil and Tomescu
+(arXiv:1512.02127v1, \S2, p.~5) at order $4k-1$ for every $k\ge2$
+by adjoining $k$ independent vertices to a path.
+The resulting graph has one vertex of degree four and all others of
+degree three. We prove that it maximizes the Randi\'c index at this order
+and that the conjectured maximum holds at every larger order.
+The proof bounds the loss from half the order using the edges joining
+the surviving tree to the deleted set. For minimum degree at least
+three it yields a separate sharp bound from order $4k-2$ to $5k-2$.
+\end{abstract}
+
+\section{The two extremal degree patterns}
+How large can the Randi\'c index be if exactly $k$ vertices must be
+deleted to leave a tree? At the smallest order in the conjecture,
+four edges of degrees $3,4$ cost less than two of degrees $2,3$.
+We show that this advantage disappears as soon as the order increases by one.
+
+All graphs are finite, simple and connected. Write $n=|V(G)|$ and $d_v$
+for the degree of $v$ in $G$. Following \cite[pp.~1--2]{ajt}, a
+\emph{$k$-apex tree} has minimum deletion size $k$ among sets $X$ for
+which the induced graph $G-X$ is a tree. An edge is \emph{asymmetric}
+if its endpoint degrees differ. We study the edge sum
+\[
+ R(G)=\sum_{uv\in E(G)}\frac{1}{\sqrt{d_ud_v}}.
+\]
+The index goes back to Randi\'c \cite{randic}. The deletion
+condition is also called the generalized quasi-tree condition
+\cite{xu}. The zeroth-order variant considered by Jamil and Tomescu
+\cite[pp.~1--2]{jt} sums powers of individual vertex degrees.
+
+For $k\ge2$ and $n\ge4k-1$, let $\widetilde G_k^n$ denote the class
+of $k$-apex trees of order $n$ with all degrees in $\{2,3\}$ and
+exactly two asymmetric edges \cite[p.~4]{ajt}. Conjecture~1 \cite[p.~5]{ajt} reads
+\begin{quote}
+\textquotedblleft If $G$ is $k$-apex tree $(k\ge2)$ of order $n\ge4k-1$, then
+\[
+ R(G)\le\frac n2-\frac{5-2\sqrt6}{6}
+\]
+and the equality holds if and only if $G\in\widetilde G_k^n$.\textquotedblright
+\end{quote}
+Set $w(a,b)=(1/\sqrt a-1/\sqrt b)^2$, $D=w(2,3)$ and $E=w(3,4)$.
+Write $B_n=n/2-D$. Then $D=(5-2\sqrt6)/6$ and
+\[
+ D-2E=\frac{2\sqrt3-1-\sqrt6}{3}>0,
+\]
+since $(1+\sqrt6)^2=7+2\sqrt6<12$.
+
+The distinction between attaining $B_n$ and maximizing $R(G)$ matters
+at the lower endpoint. Both degree patterns occur there for each $k$.
+
+\newpage
+\begin{theorem}\label{main}
+For integers $k\ge2$, $n\ge4k-1$, put $D=(5-2\sqrt6)/6$,
+$E=(1/\sqrt3-1/2)^2$ and $B_n=n/2-D$. The maximum Randi\'c index among $k$-apex trees of order
+$n\ge4k-1$ is
+\[
+ \begin{cases}
+ n/2-2E,& n=4k-1,\\
+ n/2-D,& n\ge4k.
+ \end{cases}
+\]
+At order $4k-1$ a graph in this class is a maximizer precisely when
+one vertex has degree four and all others have degree three.
+These are the only graphs in the stated range with $R(G)>B_n$.
+At every order in the theorem,
+$R(G)=B_n$ holds exactly when all degrees belong to $\{2,3\}$
+and exactly two edges join different degrees.
+\end{theorem}
+
+\paragraph{Fixed size and fixed deletion number.}
+Gutman, Araujo and Morales \cite{gam} studied bounds for saturated
+hydrocarbons with prescribed numbers of carbon atoms and bonds.
+For a connected graph with cyclomatic number $c=|E(G)|-n+1\ge3$,
+Ashrafi, Ghalavand and Pourbabaee \cite[Theorem~2.8(1), p.~6]{agp}
+give the bound $B_n$ and its equality condition when $n\ge2c-1$.
+Their class $\Lambda^1_c(n)$ has $3c-4$ edges of type $3,3$, two of
+type $2,3$ and $n-2c+1$ of type $2,2$. These counts follow from the
+degree sum for the stated equality pattern.
+The examples below attaining $B_n$ have $c=2k$.
+The counterexamples have $c=2k+1$ and $n=2c-3$.
+Fixing $k$ leaves $c$ free, so the proof must also control denser graphs.
+The maximum principle of Ali et al.\ \cite[Theorem~1, p.~2]{ali}
+requires an increasing kernel, whereas $(ab)^{-1/2}$ decreases in either argument.
+
+Akhter and Yasin \cite[p.~8]{ay} refer to an upper bound in their
+reference~[7]. That paper treats Zagreb indices and proposes the
+Randi\'c problem for further study \cite[\S4, p.~230]{zag}.
+
+\section{Attaining both values}
+Expanding the squares in \cite[Lemma~1, p.~2]{ajt}, attributed there to Caporossi et al.\ \cite{cap}, gives the identity
+\begin{equation}\label{loss}
+ L:=n-2R(G)=\sum_{uv\in E(G)}w(d_u,d_v),
+\end{equation}
+because each vertex contributes $1/d_v$ once per incident edge.
+
+\paragraph{Varying the degrees on the deleted side.}
+We adapt the path construction in \cite[Figs.~1--2, pp.~4--5]{ajt}.
+For $k\ge2$ and an integer $0\le r\le k$, take a path on $3k-2+r$ vertices.
+Add $k$ independent vertices $X=\{x_1,\ldots,x_k\}$ and join both endpoints
+to both $x_1$ and $x_2$. Give the first $r$ added vertices target degree
+four and the others target degree three. Divide the path interior in
+order into $k$ blocks whose lengths are the target degrees less the
+endpoint incidences. Join each vertex of block $i$ to $x_i$.
+
+The lengths are positive and sum to $3k+r-4$, as required.
+All path vertices have degree three. The order is $4k-2+r$,
+and the degree sum gives $|E(G)|-n=2k-1+r$.
+Deleting $X$ leaves the path. Deleting $s<k$ vertices removes at most
+$3s+r$ edges, leaving at least $2k-1-2s>0$ more edges than vertices.
+Thus the minimum deletion size is $k$. All $4r$ edges incident with
+degree four have other endpoint of degree three, so $L=4rE$.
+For $r=1$ the blocks have lengths $2,1,3,\ldots,3$ and
+$R(G)-B_n=D-2E>0$.
+
+\paragraph{The comparison graphs.}
+Take $r=0$ in this construction. The graph is cubic on
+$4k-2$ vertices. Subdivide one path edge with $n-(4k-2)\ge1$ new
+vertices. Deleting $X$ still leaves a path. Each subdivision adds one
+edge and one vertex, so the edge count minus the order remains
+$(6k-3)-(4k-2)=2k-1$. Deleting $s<k$ vertices reduces this difference
+by at most $2s$, again ruling out a tree. The two ends of the subdivided
+edge give exactly two asymmetric edges, hence $L=2D$.
+
+\section{The upper bound}
+\begin{theorem}\label{cutthm}
+Let $G$ be a connected simple graph of minimum degree at least three
+and order $n\ge4k-2$, where $k\ge2$ is an integer. Suppose deleting
+a set $X$ of $k$ vertices leaves an induced tree. Its Randi\'c index satisfies
+\[
+ R(G)\le n/2-2(n-4k+2)(1/\sqrt3-1/2)^2.
+\]
+Equality holds exactly when $X$ is independent, every vertex outside $X$
+has degree three in $G$, and the degrees in $X$ are three or four.
+The bound is attained for every $4k-2\le n\le5k-2$ even with minimum
+deletion size $k$, and is strict for $n>5k-2$.
+\end{theorem}
+
+\begin{proof}
+
+Put $T=G-X$. Write $e(X)$ for the number of edges
+within $X$. Counting the edges between $X$ and $T$ from both sides gives
+\[
+ \sum_{x\in X}(d_x-3)-\sum_{v\in T}(d_v-3)
+ =n-4k+2+2e(X),
+\]
+since $T$ has $n-k-1$ edges. To distribute the excess $d-3$ among
+the incident edges, put $q(d)=1-3/d$. Write $vx$ for a crossing edge,
+with $v\in T$, $x\in X$, and let $d_T(v)$ count the neighbors of $v$
+in $T$. Expanding $d-3=dq(d)$ over incidences gives
+\begin{equation}\label{cut}
+ r:=n-4k+2
+ =\sum_{vx}\bigl(q(d_x)-q(d_v)\bigr)
+ -\sum_{v\in T}d_T(v)q(d_v)
+ -\sum_{xy\in E(G[X])}\left(\frac3{d_x}+\frac3{d_y}\right).
+\end{equation}
+
+Write $F_v$ for the sum of
+$q(d_x)-q(d_v)$ over crossing edges at $v\in T$, less
+$d_T(v)q(d_v)$. We bound $F_v$ by the sum of the corresponding
+weights $w(d_v,d_x)$ times 24, with one exception.
+
+For $d_v=3$ and $b=d_x>3$, the ratio
+\[
+ \frac{q(b)}{w(3,b)}
+ =3\,\frac{1/\sqrt3+1/\sqrt b}{1/\sqrt3-1/\sqrt b}
+\]
+decreases with $b$. At $b=5$ it is $12+3\sqrt{15}<24$.
+At $b=4$ the contribution to $F_v$ is $1/4$, at cost $E$.
+For $b=3$ both terms vanish.
+
+For $a=d_v\ge4$ and $b=d_x$, completing the square gives
+\[
+ q(b)-q(a)-24w(a,b)
+ =\frac1{3a}-27\left(\frac1{\sqrt b}-\frac8{9\sqrt a}\right)^2.
+\]
+Each $v$ has at least one neighbor in $T$, so at most $a-1$ crossing
+edges. Their total error is at most $(a-1)/(3a)\le(a-3)/a=q(a)$,
+which is absorbed by $d_T(v)q(a)$ in \eqref{cut}.
+
+Let $j$ count the crossing edges with $d_v=3$ and $d_x=4$.
+Write $L_T$ for the sum in \eqref{loss} restricted to edges of $T$.
+Dropping the last sum in \eqref{cut} now gives
+\begin{equation}\label{j}
+ r\le j/4+24(L-L_T-jE).
+\end{equation}
+We use the rational bounds
+\[
+ 0.01683<D<0.01684,\qquad 0.00598<E<0.00599,
+\]
+obtained from $D=(5-2\sqrt6)/6$ and $E=(7-4\sqrt3)/12$ by
+squaring. As $24<1/(4E)$, \eqref{j} gives $r\le L/(4E)$.
+Equality forces $L=jE$, so all edges except the $j$ specified ones
+are symmetric. Also the last sum in \eqref{cut} must vanish, so $X$
+is independent. The vertices in $T$ have a common degree in $G$.
+If it exceeds three, their internal terms $d_T(v)q(d_v)$ are positive
+and all crossing differences vanish, contradicting $r\ge0$.
+Thus the common degree is three, and all vertices in $X$ have degree
+three or four. Conversely, the degree count then gives exactly $r$
+vertices of degree four in $X$, so $L=4rE$. This requires $r\le k$,
+and Section~2 realizes each such $r$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+A leaf forces $L\ge w(1,2)>2D$ by its incident edge.
+If the minimum degree is two, the degree-two vertices form a proper
+subset, since a connected 2-regular graph is a cycle and $k\ge2$.
+The number of edges leaving this subset is positive and even by the
+degree sum. Each costs at least $D$, so $L\ge2D$. Equality requires
+exactly two such edges, both to vertices of degree three, and all other
+edges symmetric. By connectivity every vertex outside the subset then
+has degree three. Conversely \eqref{loss} gives equality throughout
+$\widetilde G_k^n$.
+
+
+For minimum degree at least three choose a deletion set $X$ of size $k$.
+Keep the notation of Theorem~\ref{cutthm}. If $R(G)\ge B_n$, then
+$L\le2D$ and $1\le r\le D/(2E)<1.5$. Hence $r=1$.
+We must still exclude values between $B_n$ and the maximum.
+By \eqref{j}, $j$ cannot vanish. Indeed, $24L\le48D<1$.
+
+
+\paragraph{Why the tree vertices all have degree three in $G$.}
+Otherwise, since $j\ge1$ and $T$ is connected, there is an edge
+of $T$ from degree three to a larger degree. Hence $L_T\ge E$.
+The right side of \eqref{j} increases with $j$ since $24E<1/4$.
+If $j\le3$, it is at most $3/4+24(2D-4E)<1$.
+Also $6E>2D$, so $j=4$.
+
+After these four edges and the indicated tree edge, at most
+$2D-5E<0.004$ is available for all other edges.
+The indicated edge must have degrees $3,4$, since
+$w(3,5)>0.016$ and $4E+0.016>2D$.
+Let $u$ be its degree-four endpoint. Among crossing edges at $u$
+at most one can go to degree five and none to a larger degree,
+since $w(4,5)>0.002$ and $w(4,6)>0.004$
+(by squaring). Thus
+\[
+ F_u\le q(5)-q(4)-q(4)=-1/10.
+\]
+Use this estimate at $u$ and the previous bounds elsewhere.
+Then $r\le 1-1/10+24(0.004)<1$, a contradiction.
+
+\paragraph{The deleted vertices.}
+Now all crossing edges start at degree three, so every $x\in X$
+meeting $T$ has degree at most six, as $w(3,7)>2D$.
+If $G[X]$ contains an edge, its component in $G[X]$ meets $T$ by
+an edge at some such $x$. Thus the last sum in \eqref{cut} is at least
+$1/2$. Since $1/(4E)>24$, the crossing terms sum to at most
+$L/(4E)\le D/(2E)<1.5$. This would give $r<1$.
+
+Consequently $X$ is independent and
+$1\le r=\sum_{x\in X}(d_x-3)<1.5$. Integrality gives $r=1$, hence
+$n=4k-1$, with exactly one degree-four vertex. Its four incident
+edges give $L=4E$ as in Section~2. This completes the classification.
+\end{proof}
+
+\section{Consequences for the related inequalities}
+\begin{corollary}
+Let $G$ be a $k$-apex tree of order $n\ge4k-1$ with $k\ge2$.
+It is nonregular. If some edge joins degrees differing by at least two,
+then $R(G)<n/2-(5-2\sqrt6)/6$. The same strict bound holds if at least
+six edges join unequal degrees.
+\end{corollary}
+\begin{proof}
+A regular graph has index $n/2$ by \eqref{loss}. Both patterns reaching
+or exceeding the proposed bound in Theorem~\ref{main} have degree
+differences at most one and at most four asymmetric edges.
+\end{proof}
+
+This recovers Theorem~1 and Corollary~1 of \cite[pp.~3--4]{ajt},
+reading \textquotedblleft almost equal\textquotedblright\ on asymmetric
+edges as differing by one. For Corollary~2 \cite[p.~5]{ajt}, which
+requires at least $2m-2$ such edges, the strict comparison therefore
+holds for integers $4\le m\le k+2$. At $m=2$ every comparison graph
+itself gives equality. At $m=2,3$ the $r=1$ examples reverse the
+comparison. Theorem~\ref{main} exhausts the exceptions.
+
+\newpage
+\paragraph{Scalar estimates.}
+The estimates in \cite[Lemmas~4--6, pp.~4--5]{ajt} also have
+small counterexamples. In Lemma~4 take $a=4$, $x=6$.
+Then $w(4,6)<D$. In Lemma~5 take $x=5$ and in Lemma~6 take $x=m=5$.
+Both give $4w(4,5)<D$. Indeed,
+$1/\sqrt6>2/5$ and $1/\sqrt5>4/9$, so the two left sides are
+less than $1/100$ and $1/81$, respectively, whereas $D>1/60$.
+The precise positivity tests follow directly. For $x>a\ge2$,
+$w(a,x)>D$ exactly when $1/\sqrt{x}<1/\sqrt a-\sqrt D$.
+For $x\ge m\ge4$, $(x-1)w(m-1,m)>D$ exactly when
+$x>1+D/w(m-1,m)$. Setting $m=x$ gives the left side
+$(1-\sqrt{1-1/x})^2$, strictly decreasing to zero.
+
+\paragraph{Formal scope.}
+In the \href{https://github.com/the-omega-institute/trureturing/blob/5cc8b31ee8c1e7666fc46a2c990edbbecf8714ba/D5/S3/Combinatorics/Graph/BoundedDegree/AkhterApexRandicRefutation.lean}{Lean source},
+\texttt{counterexamples} proves the $r=1$ construction for every
+$k\ge2$, including deletion minimality and the exact excess.
+The theorem \texttt{result} uses $k=2$ to negate \texttt{claim}.
+The other constructions, sharp upper bounds and equality
+classification are proved here in writing.
+
+\begin{thebibliography}{10}
+\raggedright
+\bibitem{ajt} N. Akhter, M. K. Jamil and I. Tomescu,
+\emph{Extremal $k$-apex Trees for Randic Index},
+\href{https://arxiv.org/abs/1512.02127v1}{arXiv:1512.02127v1} (2015).
+\bibitem{jt} M. K. Jamil and I. Tomescu,
+\emph{Zeroth-order general Randi\'c index of $k$-generalized quasi trees},
+\href{https://arxiv.org/abs/1801.03885v1}{arXiv:1801.03885v1} (2018).
+\bibitem{randic} M. Randi\'c, \emph{On Characterization of Molecular Branching},
+J. Am. Chem. Soc. 97 (1975), 6609--6615.
+\href{https://doi.org/10.1021/ja00856a001}{doi:10.1021/ja00856a001}.
+\bibitem{xu} K. Xu, J. Wang and H. Liu,
+\emph{The Harary index of ordinary and generalized quasi-tree graphs},
+J. Appl. Math. Comput. 45 (2014), 365--374.
+\href{https://doi.org/10.1007/s12190-013-0727-4}{doi:10.1007/s12190-013-0727-4}.
+\bibitem{gam} I. Gutman, O. Araujo and D. A. Morales,
+\emph{Bounds for the Randi\'c Connectivity Index},
+J. Chem. Inf. Comput. Sci. 40 (2000), 593--598.
+\href{https://doi.org/10.1021/ci990095s}{doi:10.1021/ci990095s}.
+\bibitem{agp} A. R. Ashrafi, A. Ghalavand and M. Pourbabaee,
+\emph{First and Second Maximum of Randi\'c Index Among all $k$-Cyclic
+Graphs of a Given Order},
+\href{https://arxiv.org/abs/1907.10996v1}{arXiv:1907.10996v1} (2019).
+\bibitem{ali} A. Ali, W. Iqbal, Z. Raza, E. E. Ali, J.-B. Liu, F. Ahmad
+and Q. A. Chaudhry, \emph{Some Vertex/Edge-Degree-Based Topological
+Indices of $r$-Apex Trees}, J. Math. (2021), 4349074.
+\href{https://doi.org/10.1155/2021/4349074}{doi:10.1155/2021/4349074}.
+\bibitem{ay} N. Akhter and H. I. Yasin,
+\emph{Extremal total eccentricity of $k$-apex trees} (2020).
+\href{https://doi.org/10.30538/psrp-odam2020.0023}{doi:10.30538/psrp-odam2020.0023}.
+\bibitem{zag} N. Akhter, M. K. Jamil and I. Tomescu,
+\href{https://www.scientificbulletin.upb.ro/static/pdfs/rez5ef_710240.pdf}{\emph{Extremal first and second Zagreb indices of apex trees}},
+U.P.B. Sci. Bull., Series A 78(4) (2016), 221--230.
+\bibitem{cap} G. Caporossi, I. Gutman, P. Hansen and L. Pavlovi\'c,
+\emph{Graphs with maximum connectivity index},
+Comput. Biol. Chem. 27 (2003), 85--90.
+\href{https://doi.org/10.1016/S0097-8485(02)00016-5}{doi:10.1016/S0097-8485(02)00016-5}.
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

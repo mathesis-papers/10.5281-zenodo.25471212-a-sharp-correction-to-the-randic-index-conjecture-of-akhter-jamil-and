@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 77195,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "765f7c290b161cd21200360ac4e43034ccf064c2e19af5d678b1107492d2ed3c",
+      "sha256": "765f7c290b161cd21200360ac4e43034ccf064c2e19af5d678b1107492d2ed3c"
+    },
+    "source": {
+      "bytes": 7641,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "db863dc5701e138a7f0eb2bc9fa96e2a7316728ef33ed72a9103b0cd0ba63c05",
+      "sha256": "db863dc5701e138a7f0eb2bc9fa96e2a7316728ef33ed72a9103b0cd0ba63c05"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We refute Conjecture 1 of Akhter, Jamil and Tomescu (arXiv:1512.02127v1, §2, p. 5) at order 4k−1 for every k≥2 by adjoining k independent vertices to a path. The resulting graph has one vertex of degree four and all others of degree three. We prove that it maximizes the Randić index at this order and that the conjectured maximum holds at every larger order. The proof bounds the loss from half the order using the edges joining the surviving tree to the deleted set. For minimum degree at least three it yields a separate sharp bound from order 4k−2 to 5k−2.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "5cc8b31ee8c1e7666fc46a2c990edbbecf8714ba",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/5cc8b31ee8c1e7666fc46a2c990edbbecf8714ba/D5/S3/Combinatorics/Graph/BoundedDegree/AkhterApexRandicRefutation.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 77195,
+      "sha256": "765f7c290b161cd21200360ac4e43034ccf064c2e19af5d678b1107492d2ed3c",
+      "url": "/api/v1/collected-papers/akhter-jamil-tomescu-2015-k-apex-randic/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-21T04:55:57.578342710Z",
+    "record": "akhter-jamil-tomescu-2015-k-apex-randic",
+    "repository_name": "10.5281-zenodo.25471212-a-sharp-correction-to-the-randic-index-conjecture-of-akhter-jamil-and",
+    "source": {
+      "bytes": 7641,
+      "sha256": "db863dc5701e138a7f0eb2bc9fa96e2a7316728ef33ed72a9103b0cd0ba63c05",
+      "url": "/api/v1/collected-papers/akhter-jamil-tomescu-2015-k-apex-randic/files/source?version=2"
+    },
+    "title": "A sharp correction to the Randić index conjecture of Akhter, Jamil and Tomescu for k-apex trees",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-21T04:55:57.578342710Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "akhter-jamil-tomescu-2015-k-apex-randic"
+  }
+}
