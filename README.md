@@ -5,13 +5,15 @@
 We refute Conjecture 1 of Akhter, Jamil and Tomescu (arXiv:1512.02127v1, §2, p. 5) at order 4k−1 for every k≥2 by adjoining k independent vertices to a path. The resulting graph has one vertex of degree four and all others of degree three. We prove that it maximizes the Randić index at this order and that the conjectured maximum holds at every larger order. The proof bounds the loss from half the order using the edges joining the surviving tree to the deleted set. For minimum degree at least three it yields a separate sharp bound from order 4k−2 to 5k−2.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25471213](https://doi.org/10.5281/zenodo.25471213)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25471212](https://doi.org/10.5281/zenodo.25471212)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [akhter-jamil-tomescu-2015-k-apex-randic](https://mathesis-omega-research.apps.chrono-ai.fun/papers/akhter-jamil-tomescu-2015-k-apex-randic?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). A sharp correction to the Randić index conjecture of Akhter, Jamil and Tomescu for k-apex trees. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/akhter-jamil-tomescu-2015-k-apex-randic?version=2
+Haobo Ma, Wenlin Zhang (2026). A sharp correction to the Randić index conjecture of Akhter, Jamil and Tomescu for k-apex trees. Mathesis, version 2. https://doi.org/10.5281/zenodo.25471213
 
 ## Statement progress
 
